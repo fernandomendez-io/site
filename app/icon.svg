@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0a0a0a"/>
+  <!-- fuselage -->
+  <ellipse cx="16" cy="15" rx="2.2" ry="11" fill="#10b981"/>
+  <!-- main wings -->
+  <path d="M16 13 L2 22 L6 23.5 L16 18 L26 23.5 L30 22 Z" fill="#10b981"/>
+  <!-- tail stabilizers -->
+  <path d="M16 23.5 L9 28.5 L11 29.5 L16 26.5 L21 29.5 L23 28.5 Z" fill="#10b981"/>
+</svg>
